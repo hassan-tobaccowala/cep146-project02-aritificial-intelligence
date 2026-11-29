@@ -33,3 +33,9 @@ A student whose C loop stops too early could ask which part of the loop conditio
 ## Why it matters
 
 If a class uses AI for some practice, instructors can make the permitted help specific. For example, they can allow hints after a first attempt and use a new problem to check independent understanding. In later courses, the boundary could change based on which skill is being assessed.
+
+## Cover image credit
+
+The [study-desk image](media-assets/study-desk.jpg) is an illustrative image created with OpenAI’s built-in ImageGen tool.
+
+Image prompt: Create a realistic editorial photograph for the right-side panel of a college presentation about learning to debug with AI. Portrait 4:5 framing. Close, over-the-shoulder view of a college student in a neutral dark green sweater at a library study desk, working through a programming problem by hand in a ruled notebook beside an open laptop. Natural daylight, warm subdued neutrals and deep forest greens, authentic quiet campus atmosphere. Keep the notebook and laptop around the middle so they survive a narrow portrait crop. Laptop content is softly out of focus, with no legible code, logos, lettering, or watermark. No graphic overlays. Generic scene, no identifiable real people.

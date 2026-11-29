@@ -1,27 +1,27 @@
 # Video script
 
-This is the recording split for Sohan and Hassan. Rehearse with a timer. The course requires a 2:30–3:00 video with human voices.
+Hassan records slides 1–3. Sohan records slides 4–6. The time markers are estimates for the combined video.
 
-## Slide 1 | Hassan | 0:00–0:25
+## Slide 1 | Hassan | 0:00–0:31
 
-Imagine you’re stuck on a programming exercise. You can ask AI to point you toward the bug, or you can ask it to write the whole solution. Both can get you unstuck, but only one makes you practice finding the problem yourself. That difference is what our presentation is about.
+Hi, I’m Hassan. Today, Sohan and I are talking about when AI helps students learn. Imagine you’re stuck on a coding exercise and you don’t know where the mistake is. You could ask AI to give you a hint, or you could ask it to write the whole solution. Either way, you might get unstuck. But with the hint, you still get to figure out what went wrong and how to fix it.
 
-## Slide 2 | Hassan | 0:25–0:57
+## Slide 2 | Hassan | 0:31–1:03
 
-In February 2026, Maya Bialik and Peter Nilsson released a book called Irreplaceable about how AI changes teaching and learning. In October, Harvard’s education magazine featured Bialik’s approach. She asks teachers to start with the skill students should learn. AI can support the practice, or it can take over the exact skill the lesson is supposed to teach. The same tool can do either, depending on how the assignment is designed.
+In February 2026, Maya Bialik and Peter Nilsson released a book called Irreplaceable about AI in education. Harvard’s education magazine covered their approach in October. What stood out to me was the idea of starting with what the student is supposed to learn. For example, if the goal is to learn debugging, I’d want the student to spend time looking for the mistake. AI could help them get started by pointing them toward one part of the code.
 
-## Slide 3 | Sohan | 0:57–1:33
+## Slide 3 | Hassan | 1:03–1:31
 
-An earlier study by Bastani and colleagues shows why that matters. They worked with nearly a thousand high school math students. During practice, students with access to a general AI chat tool did better. But when they took a test without AI, that group scored seventeen percent lower than students who practiced without it. A version designed to tutor with safeguards largely avoided that drop. This was one setting, but it shows why finishing practice and learning the skill are two different things.
+A study with nearly a thousand high school math students shows why this matters. Students using a general AI chatbot did better during practice. But when they took a later test without AI, they scored 17 percent lower than students who practiced without it. A version designed to guide students through the work largely avoided that drop. Sohan will show what that could look like in a programming lab.
 
-## Slide 4 | Sohan | 1:33–2:06
+## Slide 4 | Sohan | 1:31–2:09
 
-Take a C loop that stops one step too early. A question like, ‘Which part of my loop condition should I check?’ gives me a place to look. I still have to trace the loop, decide what to change, and see if the fix works. Then I can try another loop without AI. If the assignment is testing debugging, that second attempt helps show whether I actually understood the mistake.
+Say I’m writing a C program and I need my loop to print zero through four, but it stops after three. I could ask AI which part of my loop condition I should check. Then I’d write down the value of my counter each time the loop runs and see where it stops. Once I spot the problem, I can change the condition and test it myself. After that, I’d try a similar loop without AI to see if I can catch the same mistake on my own.
 
-## Slide 5 | Hassan | 2:06–2:31
+## Slide 5 | Sohan | 2:09–2:39
 
-For a practice lab, a professor could allow hints after a student tries the problem. For an assessment, the professor could ask students to walk through a new example on their own. Over time, the rules could change as students get more experience. What matters is being clear about the skill they’re expected to show.
+For a practice lab, I think getting a hint is fine after I’ve tried the problem myself. Sometimes a small hint is enough to get me moving again. For an assessment, I’d expect to solve a new example on my own and explain how I got there. That gives my professor a chance to see what I understood and gives me a better sense of what I still need to practice.
 
-## Slide 6 | Sohan | 2:31–2:49
+## Slide 6 | Sohan | 2:39–2:57
 
-Here’s our question. For a graded programming lab, where would you draw the line between an AI hint and AI doing the work? Think of one kind of help you would allow and explain why.
+So here’s our question. For a graded programming lab, where would you draw the line between an AI hint and AI doing the work? Give one example of the kind of help you’d allow and tell us why.
