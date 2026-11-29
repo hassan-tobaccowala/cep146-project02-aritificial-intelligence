@@ -21,6 +21,7 @@ In 2026, Maya Bialik and Peter Nilsson published *Irreplaceable*, a book about h
 
 - [Research notes and sources](research-notes.md)
 - [Video script](video-script.md)
+- [PowerPoint slides with speaker notes](presentation.pptx)
 - [Discussion post draft](discussion-post.md)
 
 ## YouTube video
